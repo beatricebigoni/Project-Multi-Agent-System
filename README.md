@@ -1,3 +1,11 @@
+> **Fork note.** This is my fork of [rossini24/Project-Multi-Agent-System](https://github.com/rossini24/Project-Multi-Agent-System),
+> the project Luca Rossini and I built for the *Multi-Agent Systems* course of the Master 2 in Artificial Intelligence,
+> Université Côte d'Azur (November 2026). The commits were made from Luca's account.
+>
+> **My part:** graphical interface, test e-mails and agent context files, RAG on the insurance member guides,
+> experiments and report. **Luca's part:** agent architecture and routing chain, identity checks,
+> conversation memory, experiments and report.
+
 # Medical practice mailbox - a multi-agent email assistant with a local LLM
 
 Java multi-agent system that helps the front desk of a private medical practice answer emails.
